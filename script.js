@@ -112,6 +112,239 @@ const missionsData = [
   }
 ];
 
+const missionCopyEn = {
+  geodis: {
+    tag: 'DELIVERED',
+    summary: 'Automatic conversion of Excel transport rate sheets into business-ready XML.',
+    metric: 'Multi-agent orchestration · LLM · XML · structured extraction',
+    desc: 'A multi-agent pipeline built to understand heterogeneous Excel transport pricing files, extract the right information and generate XML that can be used by business systems.',
+    pipeline: [
+      { label: 'Excel files', desc: 'Reading transport rate sheets.' },
+      { label: 'Business analysis', desc: 'Detecting useful zones.' },
+      { label: 'AI agents', desc: 'Controlled extraction and mapping.' },
+      { label: 'Structured XML', desc: 'Ready for integration.' },
+      { label: 'Quality checks', desc: 'Comparison with expected outputs.' }
+    ]
+  },
+  lmh: {
+    tag: 'DELIVERED',
+    title: 'Lyon Métropole Habitat',
+    summary: 'Automatic classification of tenant requests.',
+    metric: 'NLP · classification · GDPR',
+    desc: 'An NLP classification system for tenant requests, designed to qualify incoming messages and route them to the right operational teams while preserving GDPR-compliant anonymisation.',
+    pipeline: [
+      { label: 'Tenant request', desc: 'Initial message or email.' },
+      { label: 'Anonymisation', desc: 'GDPR-compliant cleaning.' },
+      { label: 'NLP classification', desc: 'Category prediction.' },
+      { label: 'Business routing', desc: 'Sent to the right team.' },
+      { label: 'Model monitoring', desc: 'Performance checks.' }
+    ]
+  },
+  princeton: {
+    tag: 'R&D',
+    title: 'DataFab / Princeton',
+    summary: 'Analysis of climate-sceptic discourse on Reddit.',
+    metric: 'NLP · stance detection · emotion detection',
+    desc: 'NLP work on a large Reddit climate corpus to detect expressed positions, emotions and recurring discourse patterns.',
+    pipeline: [
+      { label: 'Reddit corpus', desc: 'Collecting posts.' },
+      { label: 'NLP cleaning', desc: 'Filtering and preparation.' },
+      { label: 'Text analysis', desc: 'Signal extraction.' },
+      { label: 'Stance / emotions', desc: 'Position and tone.' },
+      { label: 'Insights', desc: 'Synthesis of findings.' }
+    ]
+  },
+  alteca: {
+    tag: 'R&D',
+    title: 'Alteca R&D',
+    summary: 'Conversational models for empathetic responses.',
+    metric: 'Mistral · fine-tuning · CVAE',
+    desc: 'Research and development on empathetic generative models using Mistral 7B fine-tuning and conditional variational auto-encoders applied to dialogue.',
+    pipeline: [
+      { label: 'Dialogue corpus', desc: 'Conversation dataset.' },
+      { label: 'Empathy markers', desc: 'Emotion signals.' },
+      { label: 'Mistral fine-tuning', desc: 'Supervised adaptation.' },
+      { label: 'CVAE experiments', desc: 'Response diversity.' },
+      { label: 'AI assistant', desc: 'More empathetic answers.' }
+    ]
+  }
+};
+
+const uiLabels = {
+  fr: {
+    menu: 'MENU',
+    close: 'FERMER',
+    contact: '> CONTACT',
+    cvPath: 'assets/cv-boris-koulevo-fr.pdf',
+    cvFile: 'cv-boris-koulevo-fr.pdf',
+    pageTitle: 'Boris Koulevo | Ingénieur IA & concepteur agentique',
+    pageDescription: 'Portfolio de Boris Koulevo, ingénieur IA et concepteur agentique. Explorez ses missions IA, ses systèmes agentiques et ses produits comme Pass ATS.',
+    missionDetail: 'Détail mission',
+    pipelineView: 'Vue du pipeline',
+    viewCase: '> Voir le cas',
+    closeFile: 'FERMER LA FICHE'
+  },
+  en: {
+    menu: 'MENU',
+    close: 'CLOSE',
+    contact: '> CONTACT',
+    cvPath: 'assets/cv-boris-koulevo-en.pdf',
+    cvFile: 'cv-boris-koulevo-en.pdf',
+    pageTitle: 'Boris Koulevo | AI Engineer & Agentic Systems Builder',
+    pageDescription: 'Portfolio of Boris Koulevo, AI engineer and agentic systems builder. Explore AI missions, agent ecosystems and products like Pass ATS.',
+    missionDetail: 'Mission detail',
+    pipelineView: 'Pipeline view',
+    viewCase: '> View case',
+    closeFile: 'CLOSE FILE'
+  }
+};
+
+const textTranslations = {
+  'IA utile · agents · produits': 'Useful AI · agents · products',
+  '[04] COMMUNAUTÉ': '[04] COMMUNITY',
+  '[05] CONTACT': '[05] CONTACT',
+  'Ingénieur IA / concepteur agentique': 'AI Engineer / Agentic Systems Builder',
+  'Je construis des systèmes IA utiles : agents, produits, pipelines et outils qui passent du prototype à l\'usage réel.': 'I build useful AI systems: agents, products, pipelines and tools that move from prototype to real-world use.',
+  'Explorer le Lab': 'Explore the Lab',
+  'Voir les projets': 'View projects',
+  'Télécharger le CV': 'Download CV',
+  'Contact & communauté': 'Contact & community',
+  'Terrain signals': 'Field signals',
+  'clients, veille, contenu': 'clients, research, content',
+  'Ingénierie IA': 'AI engineering',
+  'LLM, Python, données': 'LLMs, Python, data',
+  'Boucle pédagogique': 'Learning loop',
+  'contenus, communauté': 'content, community',
+  'Systèmes clients': 'Client systems',
+  'Agents personnels': 'Personal agents',
+  'Nao, hub, mode mission': 'Nao, hub, mission mode',
+  'Produits & contenus': 'Products & content',
+  'Pass ATS, Parlons IA': 'Pass ATS, Parlons IA',
+  'Construire. Connecter. Déléguer.': 'Build. Connect. Delegate.',
+  'Mon écosystème personnel d\'agents IA. La conversation comme interface. Un agent central qui relie mémoire, outils, MCP et mini-apps pour agir dans mon quotidien.': 'My personal AI agent ecosystem. Conversation as the interface. A central agent connects memory, tools, MCP and mini-apps to act in my daily workflows.',
+  'ÉCOSYSTEME': 'ECOSYSTEM',
+  'Messages & commandes': 'Messages & commands',
+  'Note vocale': 'Voice note',
+  'Parler pour déléguer': 'Speak to delegate',
+  'Fichiers': 'Files',
+  'Documents, notes, données': 'Documents, notes, data',
+  'Mémoire persistante': 'Persistent memory',
+  'Contexte, préférences, historique': 'Context, preferences, history',
+  'Outils / Connecteurs': 'Tools / Connectors',
+  'API, services, intégrations': 'APIs, services, integrations',
+  'Protocole de contexte pour agents': 'Context protocol for agents',
+  'Mode mission': 'Mission mode',
+  'Objectifs & exécution auto': 'Goals & autonomous execution',
+  'Hub personnel': 'Personal hub',
+  'Mini-apps & tableau de bord': 'Mini-apps & dashboard',
+  'Sorties': 'Outputs',
+  'Actions, digests, code...': 'Actions, digests, code...',
+  'Agent personnel': 'Personal agent',
+  'Mémoire': 'Memory',
+  'Contexte long terme': 'Long-term context',
+  'API & intégrations': 'APIs & integrations',
+  'Protocole de contexte': 'Context protocol',
+  'Objectifs & exéc. auto': 'Goals & auto execution',
+  'Entrées': 'Inputs',
+  'Telegram, notes vocales, fichiers': 'Telegram, voice notes, files',
+  'Outils': 'Tools',
+  'Connecteurs & API': 'Connectors & APIs',
+  'Protocole agents': 'Agent protocol',
+  'Mission': 'Mission',
+  'Exéc. auto': 'Auto exec.',
+  'Couches agentiques': 'Agentic layers',
+  'Inputs': 'Inputs',
+  'Messages Telegram, vocal, fichiers et contexte utilisateur.': 'Telegram messages, voice, files and user context.',
+  'Comprend le besoin, choisit les outils et orchestre l\'exécution.': 'Understands the need, chooses tools and orchestrates execution.',
+  'Mémoire + MCP': 'Memory + MCP',
+  'Relie mémoire persistante, données et connecteurs externes.': 'Connects persistent memory, data and external connectors.',
+  'Produit des actions concrètes : digests, code, rappels, documents.': 'Produces concrete actions: digests, code, reminders, documents.',
+  'Timeline verticale': 'Vertical timeline',
+  'TELEGRAM | VOCAL | FICHIERS': 'TELEGRAM | VOICE | FILES',
+  'Canaux de commande et d\'entrée de données.': 'Command and data input channels.',
+  'AGENT PERSONNEL': 'PERSONAL AGENT',
+  'Comprend le contexte, prend les décisions et planifie l\'exécution.': 'Understands context, makes decisions and plans execution.',
+  'MÉMOIRE': 'MEMORY',
+  'Préférences, historique et contexte utilisateur long terme.': 'Preferences, history and long-term user context.',
+  'OUTILS / CONNECTEURS': 'TOOLS / CONNECTORS',
+  'Appels d\'APIs tierces, intégration de services, et actions concrètes.': 'Third-party API calls, service integrations and concrete actions.',
+  'Model Context Protocol pour connecter dynamiquement les sources de données.': 'Model Context Protocol to dynamically connect data sources.',
+  'MODE MISSION': 'MISSION MODE',
+  'Planification autonome et résolution asynchrone d\'objectifs complexes.': 'Autonomous planning and asynchronous resolution of complex goals.',
+  'PERSONAL HUB': 'PERSONAL HUB',
+  'Interface de contrôle pour les mini-applications (Budget, Planner, Notes).': 'Control interface for mini-apps: budget, planner, notes.',
+  'MISSIONS IA': 'AI MISSIONS',
+  'Des systèmes IA appliqués à des problèmes métier concrets.': 'AI systems applied to concrete business problems.',
+  'Plateforme IA de recherche d\'emploi & CV': 'AI job search & resume platform',
+  'Plateforme IA complète pour la recherche d\'offres d\'emploi, l\'analyse de profil candidat et la génération automatique de CV optimisé et adapté aux critères ATS.': 'A complete AI platform for job search, candidate profile analysis and automatic generation of optimized resumes tailored to ATS criteria.',
+  'Produit déployé →': 'Live product →',
+  'Flux produit': 'Product flow',
+  'Profil candidat': 'Candidate profile',
+  'Offre d\'emploi / API': 'Job offer / API',
+  '[03] MOTEUR IA': '[03] AI ENGINE',
+  'Agent de matching IA': 'AI matching agent',
+  'Adaptation du CV': 'Resume adaptation',
+  'Export Word / PDF': 'Word / PDF export',
+  'Plateforme IA pour adapter son CV à une offre.': 'AI platform to adapt a resume to a job offer.',
+  'Parcours': 'Flow',
+  '1. CV / profil': '1. Resume / profile',
+  '2. Offre d\'emploi': '2. Job offer',
+  '3. Agent de matching IA': '3. AI matching agent',
+  '4. Adaptation du CV': '4. Resume adaptation',
+  '5. CV Word / PDF': '5. Word / PDF resume',
+  'LA COMMUNAUTÉ': 'THE COMMUNITY',
+  'EN MOUVEMENT': 'IN MOTION',
+  'Une communauté active autour de l\'IA utile, du build et du partage.': 'An active community around useful AI, building and knowledge sharing.',
+  'ABONNÉS': 'FOLLOWERS',
+  'CHAÎNE': 'CHANNEL',
+  'MEMBRES': 'MEMBERS',
+  'COMMUNAUTÉ': 'COMMUNITY',
+  'WEBINAIRES': 'WEBINARS',
+  '& FORMATIONS IA': '& AI TRAINING',
+  'RESTONS': 'LET\'S',
+  'EN CONTACT': 'CONNECT',
+  'Vous cherchez quelqu\'un capable de comprendre le métier, construire le système IA et l\'expliquer aux équipes ?': 'Looking for someone who can understand the business, build the AI system and explain it to teams?',
+  'VOIR PROJETS →': 'VIEW PROJECTS →',
+  'TÉLÉCHARGER CV →': 'DOWNLOAD CV →',
+  '© 2026 Boris Koulevo • Tous droits réservés.': '© 2026 Boris Koulevo • All rights reserved.',
+  'FAIT AVEC INTENTION': 'MADE WITH INTENTION',
+  'ET CODE': 'AND CODE',
+  'PARLONS': 'LET\'S TALK',
+  'Une communauté en mouvement.': 'A community in motion.',
+  'Vulgarisation IA, retours d\'expérience, ressources pratiques, webinaires et échanges autour des usages concrets de l\'IA.': 'AI education, field notes, practical resources, webinars and discussions around concrete AI use cases.',
+  'ABONNÉS TIKTOK': 'TIKTOK FOLLOWERS',
+  'CHAÎNE WHATSAPP': 'WHATSAPP CHANNEL',
+  'COMMUNAUTÉ WHATSAPP': 'WHATSAPP COMMUNITY',
+  'WEBINAIRES & FORMATIONS': 'WEBINARS & TRAINING',
+  'Restons en contact.': 'Let\'s connect.',
+  'Je peux cadrer le besoin, concevoir l\'architecture, construire le produit et l\'expliquer aux équipes.': 'I can frame the need, design the architecture, build the product and explain it to teams.',
+  'VOIR PROJETS': 'VIEW PROJECTS',
+  'TÉLÉCHARGER CV': 'DOWNLOAD CV',
+  'MERCI D\'AVOIR PARCOURU LE LAB': 'THANKS FOR EXPLORING THE LAB',
+  'A BIENTOT !': 'SEE YOU SOON!'
+};
+
+let currentLang = localStorage.getItem('portfolio-lang') || 'fr';
+let activeMissionsData = getLocalizedMissions(currentLang);
+
+function getLocalizedMissions(lang) {
+  if (lang !== 'en') return missionsData;
+
+  return missionsData.map((mission) => {
+    const copy = missionCopyEn[mission.id];
+    if (!copy) return mission;
+
+    return {
+      ...mission,
+      ...copy,
+      pipeline: mission.pipeline.map((step, index) => ({
+        ...step,
+        ...(copy.pipeline[index] || {})
+      }))
+    };
+  });
+}
+
 // ==========================================================================
 // CORE APPLICATION INITS
 // ==========================================================================
@@ -141,7 +374,7 @@ document.addEventListener('DOMContentLoaded', () => {
       const isOpened = mobileNavDrawer.classList.contains('open');
       const textSpan = mobileMenuToggle.querySelector('span');
       if (textSpan) {
-        textSpan.textContent = isOpened ? 'FERMER' : 'MENU';
+        textSpan.textContent = isOpened ? uiLabels[currentLang].close : uiLabels[currentLang].menu;
       }
     });
 
@@ -151,7 +384,7 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileNavDrawer.classList.remove('open');
         const textSpan = mobileMenuToggle.querySelector('span');
         if (textSpan) {
-          textSpan.textContent = 'MENU';
+          textSpan.textContent = uiLabels[currentLang].menu;
         }
       }
     });
@@ -163,7 +396,7 @@ document.addEventListener('DOMContentLoaded', () => {
         mobileNavDrawer.classList.remove('open');
         const textSpan = mobileMenuToggle.querySelector('span');
         if (textSpan) {
-          textSpan.textContent = 'MENU';
+          textSpan.textContent = uiLabels[currentLang].menu;
         }
       });
     });
@@ -177,6 +410,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const mobileOverlay = document.getElementById('mobile-mission-overlay');
   const mobileDialog = mobileOverlay ? mobileOverlay.querySelector('.mobile-dialog') : null;
 
+  setupLanguageSwitch();
+  applyLanguage(currentLang, { renderMissions: false });
+
   if (missionsGrid) {
     // 1. Render all cards dynamically
     renderMissionCards();
@@ -185,6 +421,88 @@ document.addEventListener('DOMContentLoaded', () => {
     selectMission('geodis');
 
     // 3. Handle card click events (distinguishing Desktop / Mobile actions)
+    bindMissionCards();
+  }
+
+  function setupLanguageSwitch() {
+    const languageButtons = document.querySelectorAll('[data-lang-option]');
+    languageButtons.forEach(button => {
+      button.addEventListener('click', () => {
+        applyLanguage(button.getAttribute('data-lang-option'));
+      });
+    });
+  }
+
+  function applyLanguage(lang, options = { renderMissions: true }) {
+    currentLang = lang === 'en' ? 'en' : 'fr';
+    localStorage.setItem('portfolio-lang', currentLang);
+    activeMissionsData = getLocalizedMissions(currentLang);
+
+    document.documentElement.lang = currentLang;
+    document.title = uiLabels[currentLang].pageTitle;
+    const description = document.querySelector('meta[name="description"]');
+    if (description) description.setAttribute('content', uiLabels[currentLang].pageDescription);
+
+    document.querySelectorAll('[data-lang-option]').forEach(button => {
+      button.classList.toggle('active', button.getAttribute('data-lang-option') === currentLang);
+    });
+
+    document.querySelectorAll('[data-cv-link]').forEach(link => {
+      link.setAttribute('href', uiLabels[currentLang].cvPath);
+      link.setAttribute('download', uiLabels[currentLang].cvFile);
+    });
+
+    const menuText = mobileMenuToggle ? mobileMenuToggle.querySelector('span') : null;
+    if (menuText) {
+      menuText.textContent = mobileNavDrawer && mobileNavDrawer.classList.contains('open')
+        ? uiLabels[currentLang].close
+        : uiLabels[currentLang].menu;
+    }
+
+    translateStaticText(currentLang);
+
+    if (options.renderMissions && missionsGrid) {
+      const activeCard = missionsGrid.querySelector('.missions__card.active');
+      const activeId = activeCard ? activeCard.getAttribute('data-id') : 'geodis';
+      renderMissionCards();
+      selectMission(activeId);
+      bindMissionCards();
+    }
+  }
+
+  function translateStaticText(lang) {
+    const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, {
+      acceptNode(node) {
+        if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+        const parent = node.parentElement;
+        if (!parent || ['SCRIPT', 'STYLE'].includes(parent.tagName)) return NodeFilter.FILTER_REJECT;
+        return NodeFilter.FILTER_ACCEPT;
+      }
+    });
+
+    const nodes = [];
+    while (walker.nextNode()) nodes.push(walker.currentNode);
+
+    nodes.forEach(node => {
+      if (!node.__i18nOriginal) node.__i18nOriginal = node.nodeValue;
+      if (lang === 'fr') {
+        node.nodeValue = node.__i18nOriginal;
+        return;
+      }
+
+      const original = node.__i18nOriginal;
+      const leading = original.match(/^\s*/)[0];
+      const trailing = original.match(/\s*$/)[0];
+      const normalized = original.replace(/\s+/g, ' ').trim();
+      const translated = textTranslations[normalized];
+
+      if (translated) {
+        node.nodeValue = `${leading}${translated}${trailing}`;
+      }
+    });
+  }
+
+  function bindMissionCards() {
     const cards = missionsGrid.querySelectorAll('.missions__card');
     cards.forEach(card => {
       card.addEventListener('click', (e) => {
@@ -192,7 +510,6 @@ document.addEventListener('DOMContentLoaded', () => {
         const id = card.getAttribute('data-id');
         if (window.innerWidth > 900) {
           selectMission(id);
-          // Smooth scroll slightly to target panel if needed, but not intrusive
         } else {
           openMobileOverlay(id);
         }
@@ -201,7 +518,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function renderMissionCards() {
-    missionsGrid.innerHTML = missionsData.map(m => `
+    missionsGrid.innerHTML = activeMissionsData.map(m => `
       <button class="missions__card ${m.accentClass}" role="tab" aria-selected="false" aria-controls="missions-detail" data-id="${m.id}">
         <div class="missions__card-header">
           <span class="missions__card-badge">${m.badge}</span>
@@ -218,7 +535,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function selectMission(missionId) {
-    const mission = missionsData.find(m => m.id === missionId);
+    const mission = activeMissionsData.find(m => m.id === missionId);
     if (!mission || !missionsDetail) return;
 
     // Toggle active state on grid cards
@@ -249,15 +566,15 @@ document.addEventListener('DOMContentLoaded', () => {
     // Inject content into desktop detail board
     missionsDetail.innerHTML = `
       <div class="missions__detail-meta">
-        <span class="missions__detail-badge">${mission.badge} Détail mission</span>
+        <span class="missions__detail-badge">${mission.badge} ${uiLabels[currentLang].missionDetail}</span>
         <h3 class="missions__detail-title">${mission.title}</h3>
         <p class="missions__detail-desc">${mission.desc}</p>
         <a href="#case-study-${mission.id}" class="btn-case-study brutalist-border brutalist-shadow btn-hover-effect">
-          &gt; Voir le cas
+          ${uiLabels[currentLang].viewCase}
         </a>
       </div>
       <div class="missions__detail-pipeline">
-        <h4 class="pipeline-title">Vue du pipeline</h4>
+        <h4 class="pipeline-title">${uiLabels[currentLang].pipelineView}</h4>
         <div class="pipeline-flow">
           ${stepsHtml.join('')}
         </div>
@@ -266,7 +583,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   function openMobileOverlay(missionId) {
-    const mission = missionsData.find(m => m.id === missionId);
+    const mission = activeMissionsData.find(m => m.id === missionId);
     if (!mission || !mobileOverlay || !mobileDialog) return;
 
     // Build vertical pipeline HTML
@@ -298,7 +615,7 @@ document.addEventListener('DOMContentLoaded', () => {
           </div>
           <h3 class="mobile-dialog__title">${mission.title}</h3>
         </div>
-        <button class="mobile-dialog__close-x" id="mobile-dialog-close-x" aria-label="Fermer la fiche">X</button>
+        <button class="mobile-dialog__close-x" id="mobile-dialog-close-x" aria-label="${uiLabels[currentLang].closeFile}">X</button>
       </div>
       <div class="mobile-dialog__body">
         <div class="mobile-dialog__metric-box">
@@ -309,7 +626,7 @@ document.addEventListener('DOMContentLoaded', () => {
           ${stepsHtml.join('')}
         </div>
         <button class="mobile-dialog__close-btn brutalist-border btn-hover-effect" id="mobile-dialog-close-btn">
-          FERMER LA FICHE
+          ${uiLabels[currentLang].closeFile}
         </button>
       </div>
     `;
