@@ -1,0 +1,1265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Boris Koulevo | Ingénieur IA & concepteur agentique</title>
+  <meta name="description" content="Portfolio de Boris Koulevo, ingénieur IA et concepteur agentique. Explorez ses missions IA, ses systèmes agentiques et ses produits comme Pass ATS.">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ==========================================================================
+       HEADER / NAVIGATION
+       ========================================================================== -->
+  <header class="header brutalist-border">
+    <div class="container header__container">
+      
+      <!-- Brand Logo & Title -->
+      <a href="#" class="header__brand">
+        <div class="header__logo-box brutalist-border">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="miter">
+            <path d="M6 3h12M9 3v6L4 18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2L15 9V3" />
+            <line x1="6" y1="15" x2="18" y2="15" stroke-dasharray="2,2" />
+          </svg>
+        </div>
+        <div class="header__brand-text">
+          <h2 class="header__title">BORIS.AI LAB</h2>
+          <div class="header__subtitle">
+            IA utile · agents · produits <span class="header__subtitle-dot"></span>
+          </div>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation Menu -->
+      <nav class="header__nav">
+        <a href="#agentic-lab" class="header__link">[01] LAB</a>
+        <a href="#missions" class="header__link">[02] MISSIONS</a>
+        <a href="#pass-ats" class="header__link">[03] PASS ATS</a>
+        <a href="#community" class="header__link">[04] COMMUNAUTÉ</a>
+        <a href="#contact" class="header__link">[05] CONTACT</a>
+      </nav>
+
+      <!-- Desktop Action Trigger -->
+      <div class="header__actions">
+        <a href="#contact" class="btn-terminal-trigger brutalist-border brutalist-shadow btn-hover-effect">
+          &gt; CONTACT
+        </a>
+      </div>
+
+      <!-- Mobile Hamburger/Menu Button -->
+      <button class="header__menu-btn brutalist-border brutalist-shadow" id="mobile-menu-toggle" aria-label="Toggle Navigation Menu">
+        <span>MENU</span>
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Overlay Menu -->
+  <div class="mobile-nav-drawer" id="mobile-nav-drawer">
+    <a href="#agentic-lab" class="mobile-nav-drawer__link">[01] LAB</a>
+    <a href="#missions" class="mobile-nav-drawer__link">[02] MISSIONS</a>
+    <a href="#pass-ats" class="mobile-nav-drawer__link">[03] PASS ATS</a>
+    <a href="#contact-mobile" class="mobile-nav-drawer__link">[04] COMMUNAUTÉ</a>
+    <a href="#contact-mobile" class="mobile-nav-drawer__link">[05] CONTACT</a>
+    <a href="#contact-mobile" class="mobile-nav-drawer__terminal-btn brutalist-border">
+      &gt; CONTACT
+    </a>
+  </div>
+
+  <!-- ==========================================================================
+       HERO SECTION
+       ========================================================================== -->
+  <main class="container">
+    <section class="hero" id="hero">
+      
+      <!-- Hero Left Column: Identity & Intro -->
+      <div class="hero__left">
+        
+        <h1 class="hero__title">BORIS<br>KOULEVO</h1>
+        
+        <div class="hero__role">
+          Ingénieur IA / concepteur agentique<span class="hero__role-cursor"></span>
+        </div>
+        
+        <div class="hero__divider"></div>
+        
+        <p class="hero__desc">
+          Je construis des systèmes IA utiles : agents, produits, pipelines et outils qui passent du prototype à l'usage réel.
+        </p>
+
+        <!-- CTAs shown on Desktop -->
+        <div class="hero__ctas">
+          <a href="#agentic-lab" class="hero__cta-primary brutalist-border brutalist-shadow btn-hover-effect">
+            Explorer le Lab 
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+          <a href="#missions" class="hero__cta-secondary brutalist-border brutalist-shadow btn-hover-effect">
+            Voir les projets
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Mobile navigation map -->
+        <div class="hero__mobile-menu" aria-label="Navigation mobile du portfolio">
+          <svg class="mobile-lab-lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+            <path class="mobile-lab-line mobile-lab-line--coral" d="M28 22 L50 50 L72 22" />
+            <path class="mobile-lab-line mobile-lab-line--cyan" d="M28 78 L50 50 L72 78" />
+          </svg>
+          <div class="mobile-lab-core">
+            Boris<br>AI
+            <i></i>
+          </div>
+          <a href="#agentic-lab" class="mobile-menu-btn mobile-menu-btn--node mobile-menu-btn--agentic mobile-menu-btn--yellow">
+            <span class="mobile-menu-btn__left">
+              <span class="mobile-menu-btn__icon">[01]</span>
+              <span class="mobile-menu-btn__label">Explorer<br>le Lab</span>
+            </span>
+            <span class="mobile-menu-btn__arrow">&rarr;</span>
+          </a>
+          <a href="#missions" class="mobile-menu-btn mobile-menu-btn--node mobile-menu-btn--missions">
+            <span class="mobile-menu-btn__left">
+              <span class="mobile-menu-btn__icon">[02]</span>
+              <span class="mobile-menu-btn__label">Missions<br>IA</span>
+            </span>
+            <span class="mobile-menu-btn__arrow">&rarr;</span>
+          </a>
+          <a href="#pass-ats" class="mobile-menu-btn mobile-menu-btn--node mobile-menu-btn--pass">
+            <span class="mobile-menu-btn__left">
+              <span class="mobile-menu-btn__icon">[03]</span>
+              <span class="mobile-menu-btn__label">Pass<br>ATS</span>
+            </span>
+            <span class="mobile-menu-btn__arrow">&rarr;</span>
+          </a>
+          <a href="#contact-mobile" class="mobile-menu-btn mobile-menu-btn--node mobile-menu-btn--contact">
+            <span class="mobile-menu-btn__left">
+              <span class="mobile-menu-btn__icon">[04]</span>
+              <span class="mobile-menu-btn__label">Contact<br>& communauté</span>
+            </span>
+            <span class="mobile-menu-btn__arrow">&rarr;</span>
+          </a>
+        </div>
+
+      </div>
+
+      <!-- Hero Right Column: Lab Board Select Screen (matches reference 01) -->
+      <div class="hero__right">
+        
+        <div class="lab-board lab-board--system">
+          
+          <!-- Board Corners decorative elements -->
+          <div class="lab-board__corner lab-board__corner--tl"></div>
+          <div class="lab-board__corner lab-board__corner--tr"></div>
+          <div class="lab-board__corner lab-board__corner--bl"></div>
+          <div class="lab-board__corner lab-board__corner--br"></div>
+
+          <div class="agent-map agent-map--hero">
+            <svg class="agent-map__connections" viewBox="0 0 700 500" preserveAspectRatio="none" aria-hidden="true">
+              <path d="M 130 250 L 242 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <line x1="298" y1="250" x2="298" y2="90" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" />
+              <line x1="298" y1="250" x2="298" y2="410" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" />
+              <path d="M 354 250 L 490 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 354 250 L 440 250 L 440 130 L 490 130" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 354 250 L 440 250 L 440 370 L 490 370" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+            </svg>
+
+            <span class="agent-map__packet agent-map__packet--voice"></span>
+            <span class="agent-map__packet agent-map__packet--memory"></span>
+            <span class="agent-map__packet agent-map__packet--hub"></span>
+
+            <div class="agent-node agent-node--input" style="top: 210px; left: 0px;">
+              <span class="agent-node__badge">[IN]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 12h4l3 8 4-16 3 8h4"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Terrain signals</span>
+                  <span class="agent-node__desc">clients, veille, contenu</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node__center agent-node__center--hero-lab">
+              <div class="agent-node__center-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 3h12M9 3v6L4 18a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2L15 9V3"/><path d="M8 15h8"/></svg>
+              </div>
+              <h4 class="agent-node__center-title">Boris AI Lab</h4>
+              <div class="agent-node__center-dots">
+                <span class="agent-node__center-dot"></span>
+                <span class="agent-node__center-dot"></span>
+                <span class="agent-node__center-dot"></span>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--yellow" style="top: 10px; left: 228px;">
+              <span class="agent-node__badge">[04]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5z"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Ingénierie IA</span>
+                  <span class="agent-node__desc">LLM, Python, données</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--coral" style="top: 410px; left: 228px;">
+              <span class="agent-node__badge">[08]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Boucle pédagogique</span>
+                  <span class="agent-node__desc">contenus, communauté</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--coral" style="top: 90px; left: 490px;">
+              <span class="agent-node__badge">[OUT]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Systèmes clients</span>
+                  <span class="agent-node__desc">Geodis, LMH, DataFab</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--cyan" style="top: 210px; left: 490px;">
+              <span class="agent-node__badge">[OUT]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Agents personnels</span>
+                  <span class="agent-node__desc">Nao, hub, mode mission</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--yellow" style="top: 330px; left: 490px;">
+              <span class="agent-node__badge">[OUT]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M9 8h6M9 12h6M9 16h4"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Produits & contenus</span>
+                  <span class="agent-node__desc">Pass ATS, Parlons IA</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- ==========================================================================
+         AGENTIC LAB SECTION
+         ========================================================================== -->
+    <section class="agentic-lab" id="agentic-lab">
+      
+      <div class="agentic-lab__layout">
+        
+        <!-- Left Side: Copy and legend -->
+        <div class="agentic-lab__info">
+          
+          <div class="section-header">
+            <span class="section-header__badge">[02]</span>
+            <h2 class="section-header__title">AGENTIC LAB</h2>
+            <p class="section-header__desc">Construire. Connecter. Déléguer.</p>
+          </div>
+          
+          <p class="agentic-lab__desc">
+            Mon écosystème personnel d'agents IA. La conversation comme interface. Un agent central qui relie mémoire, outils, MCP et mini-apps pour agir dans mon quotidien.
+          </p>
+
+          <!-- Legend list of modules -->
+          <div class="agentic-legend">
+            <h4 class="agentic-legend__title">ÉCOSYSTEME</h4>
+            
+            <div class="agentic-legend__item" data-target="node-tg">
+              <span class="agentic-legend__badge">[01]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+              </span>
+              <span class="agentic-legend__label">Telegram</span>
+              <span class="agentic-legend__desc">Messages & commandes</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-voice">
+              <span class="agentic-legend__badge">[02]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 19v4M8 23h8"/></svg>
+              </span>
+              <span class="agentic-legend__label">Note vocale</span>
+              <span class="agentic-legend__desc">Parler pour déléguer</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-files">
+              <span class="agentic-legend__badge">[03]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              </span>
+              <span class="agentic-legend__label">Fichiers</span>
+              <span class="agentic-legend__desc">Documents, notes, données</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-memory">
+              <span class="agentic-legend__badge">[04]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+              </span>
+              <span class="agentic-legend__label">Mémoire persistante</span>
+              <span class="agentic-legend__desc">Contexte, préférences, historique</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-tools">
+              <span class="agentic-legend__badge">[05]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </span>
+              <span class="agentic-legend__label">Outils / Connecteurs</span>
+              <span class="agentic-legend__desc">API, services, intégrations</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-mcp">
+              <span class="agentic-legend__badge">[06]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"/></svg>
+              </span>
+              <span class="agentic-legend__label">MCP</span>
+              <span class="agentic-legend__desc">Protocole de contexte pour agents</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-mission">
+              <span class="agentic-legend__badge">[07]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+              </span>
+              <span class="agentic-legend__label">Mode mission</span>
+              <span class="agentic-legend__desc">Objectifs & exécution auto</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-hub">
+              <span class="agentic-legend__badge">[08]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+              </span>
+              <span class="agentic-legend__label">Hub personnel</span>
+              <span class="agentic-legend__desc">Mini-apps & tableau de bord</span>
+            </div>
+
+            <div class="agentic-legend__item" data-target="node-outputs">
+              <span class="agentic-legend__badge">[OUT]</span>
+              <span class="agentic-legend__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              </span>
+              <span class="agentic-legend__label">Sorties</span>
+              <span class="agentic-legend__desc">Actions, digests, code...</span>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Right Side: Interactive Desktop Diagram (hidden on mobile) -->
+        <div class="agentic-lab__visual">
+          <div class="agent-map">
+            
+            <!-- Connection Dotted lines (Desktop layout coordinates) -->
+            <svg class="agent-map__connections" viewBox="0 0 700 500" preserveAspectRatio="none">
+              <!-- Inputs -> Agent lines -->
+              <path d="M 130 70 L 210 70 L 210 250 L 242 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 130 250 L 242 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 130 430 L 210 430 L 210 250 L 242 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              
+              <!-- Agent -> Memory / Hub lines -->
+              <line x1="298" y1="250" x2="298" y2="90" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" />
+              <line x1="298" y1="250" x2="298" y2="410" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" />
+              
+              <!-- Agent -> Right modules lines -->
+              <path d="M 354 250 L 405 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 354 250 L 390 250 L 390 130 L 405 130" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 354 250 L 390 250 L 390 370 L 405 370" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+
+              <!-- Right modules -> Outputs lines -->
+              <path d="M 560 130 L 570 130 L 570 250 L 575 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 560 250 L 575 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+              <path d="M 560 370 L 570 370 L 570 250 L 575 250" stroke="#121212" stroke-width="1.5" stroke-dasharray="3,3" fill="none" />
+            </svg>
+
+            <span class="agent-map__packet agent-map__packet--telegram"></span>
+            <span class="agent-map__packet agent-map__packet--voice"></span>
+            <span class="agent-map__packet agent-map__packet--files"></span>
+            <span class="agent-map__packet agent-map__packet--memory"></span>
+            <span class="agent-map__packet agent-map__packet--hub"></span>
+            <span class="agent-map__packet agent-map__packet--tools"></span>
+            <span class="agent-map__packet agent-map__packet--mcp"></span>
+            <span class="agent-map__packet agent-map__packet--mission"></span>
+            <span class="agent-map__packet agent-map__packet--output-tools"></span>
+            <span class="agent-map__packet agent-map__packet--output-mcp"></span>
+            <span class="agent-map__packet agent-map__packet--output-mission"></span>
+
+            <!-- Inputs (Left side) -->
+            <div class="agent-node agent-node--input" style="top: 30px; left: 0px;" id="node-tg">
+              <span class="agent-node__badge">[01]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Telegram</span>
+                  <span class="agent-node__desc">Messages & commandes</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--input" style="top: 210px; left: 0px;" id="node-voice">
+              <span class="agent-node__badge">[02]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v1a7 7 0 0 1-14 0v-1M12 19v4M8 23h8"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Note vocale</span>
+                  <span class="agent-node__desc">Parler pour déléguer</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--input" style="top: 390px; left: 0px;" id="node-files">
+              <span class="agent-node__badge">[03]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Fichiers</span>
+                  <span class="agent-node__desc">Documents, notes, données</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Central Agent Core -->
+            <div class="agent-node__center" id="node-agent">
+              <div class="agent-node__center-avatar">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="8" cy="16" r="1.5"/><circle cx="16" cy="16" r="1.5"/><path d="M9 7l3 3 3-3M12 10v1"/></svg>
+              </div>
+              <h4 class="agent-node__center-title">Agent personnel</h4>
+              <div class="agent-node__center-dots">
+                <span class="agent-node__center-dot"></span>
+                <span class="agent-node__center-dot"></span>
+                <span class="agent-node__center-dot"></span>
+              </div>
+            </div>
+
+            <!-- Orbiting Modules (Top, Bottom, Right) -->
+            <div class="agent-node agent-node--module agent-node--yellow" style="top: 10px; left: 228px;" id="node-memory">
+              <span class="agent-node__badge">[04]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/><path d="M3 12c0 1.66 4 3 9 3s9-1.34 9-3"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Mémoire</span>
+                  <span class="agent-node__desc">Contexte long terme</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--coral" style="top: 410px; left: 228px;" id="node-hub">
+              <span class="agent-node__badge">[08]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/><rect x="14" y="12" width="7" height="9"/><rect x="3" y="16" width="7" height="5"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Hub personnel</span>
+                  <span class="agent-node__desc">Mini-apps & tableau de bord</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--coral" style="top: 90px; left: 405px;" id="node-tools">
+              <span class="agent-node__badge">[05]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Outils / Connecteurs</span>
+                  <span class="agent-node__desc">API & intégrations</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--cyan" style="top: 210px; left: 405px;" id="node-mcp">
+              <span class="agent-node__badge">[06]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 15h3M1 9h3M1 15h3"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">MCP</span>
+                  <span class="agent-node__desc">Protocole de contexte</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="agent-node agent-node--module agent-node--yellow" style="top: 330px; left: 405px;" id="node-mission">
+              <span class="agent-node__badge">[07]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Mode mission</span>
+                  <span class="agent-node__desc">Objectifs & exéc. auto</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Outputs Node (Right side) -->
+            <div class="agent-node agent-node--output" style="top: 210px; left: 575px;" id="node-outputs">
+              <span class="agent-node__badge">[OUT]</span>
+              <div class="agent-node__content">
+                <span class="agent-node__icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+                </span>
+                <div class="agent-node__text">
+                  <span class="agent-node__label">Sorties</span>
+                  <span class="agent-node__desc">Actions, digests, code...</span>
+                </div>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="agentic-mobile-prototypes" aria-label="Variantes mobiles du diagramme agentique">
+          <div class="agentic-mobile-option">
+            <div class="mobile-agent-map brutalist-border">
+              <svg class="mobile-agent-map__lines" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true">
+                <path class="mobile-agent-map__line mobile-agent-map__line--coral" d="M24 50 L41 50" />
+                <path class="mobile-agent-map__line mobile-agent-map__line--yellow" d="M50 30 L50 42" />
+                <path class="mobile-agent-map__line mobile-agent-map__line--coral" d="M50 58 L50 70" />
+                <path class="mobile-agent-map__line mobile-agent-map__line--cyan" d="M59 43 L78 25" />
+                <path class="mobile-agent-map__line mobile-agent-map__line--cyan" d="M61 50 L78 50" />
+                <path class="mobile-agent-map__line mobile-agent-map__line--yellow" d="M59 57 L78 75" />
+              </svg>
+              <div class="mobile-agent-map__core">
+                <span>Agent</span>
+                <strong>Perso</strong>
+              </div>
+              <div class="mobile-agent-map__node mobile-agent-map__node--inputs">
+                <span>[IN]</span>
+                <strong>Entrées</strong>
+                <small>Telegram, notes vocales, fichiers</small>
+              </div>
+              <div class="mobile-agent-map__node mobile-agent-map__node--memory">
+                <span>[MEM]</span>
+                <strong>Mémoire</strong>
+                <small>Contexte long terme</small>
+              </div>
+              <div class="mobile-agent-map__node mobile-agent-map__node--hub">
+                <span>[HUB]</span>
+                <strong>Hub</strong>
+                <small>Mini-apps</small>
+              </div>
+              <div class="mobile-agent-map__node mobile-agent-map__node--tools">
+                <span>[OUT]</span>
+                <strong>Outils</strong>
+                <small>Connecteurs & API</small>
+              </div>
+              <div class="mobile-agent-map__node mobile-agent-map__node--mcp">
+                <span>[MCP]</span>
+                <strong>MCP</strong>
+                <small>Protocole agents</small>
+              </div>
+              <div class="mobile-agent-map__node mobile-agent-map__node--mission">
+                <span>[AUTO]</span>
+                <strong>Mission</strong>
+                <small>Exéc. auto</small>
+              </div>
+            </div>
+          </div>
+
+          <div class="agentic-mobile-option">
+            <div class="agentic-mobile-option__header">
+              <span>[B]</span>
+              <strong>Couches agentiques</strong>
+            </div>
+            <div class="mobile-agent-layers">
+              <details class="mobile-agent-layer brutalist-border" open>
+                <summary><span>[01]</span> Inputs</summary>
+                <p>Messages Telegram, vocal, fichiers et contexte utilisateur.</p>
+              </details>
+              <details class="mobile-agent-layer brutalist-border">
+                <summary><span>[02]</span> Agent personnel</summary>
+                <p>Comprend le besoin, choisit les outils et orchestre l'exécution.</p>
+              </details>
+              <details class="mobile-agent-layer brutalist-border">
+                <summary><span>[03]</span> Mémoire + MCP</summary>
+                <p>Relie mémoire persistante, données et connecteurs externes.</p>
+              </details>
+              <details class="mobile-agent-layer brutalist-border">
+                <summary><span>[04]</span> Sorties</summary>
+                <p>Produit des actions concrètes : digests, code, rappels, documents.</p>
+              </details>
+            </div>
+          </div>
+
+          <div class="agentic-mobile-option__header agentic-mobile-option__header--stack">
+            <span>[C]</span>
+            <strong>Timeline verticale</strong>
+          </div>
+        </div>
+
+        <!-- Mobile Stack Flow (matches reference 08, visible only on mobile) -->
+        <div class="agentic-lab__mobile-flow">
+          
+          <!-- Node 01: Inputs Group -->
+          <div class="agent-mobile-card agent-mobile-card--yellow">
+            <div class="agent-mobile-card__header">
+              <span class="agent-mobile-card__badge">[01]</span>
+              <div class="agent-mobile-card__icons">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 2 15 22 11 13 2 9 22 2"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/></svg>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/></svg>
+              </div>
+            </div>
+            <div class="agent-mobile-card__title">TELEGRAM | VOCAL | FICHIERS</div>
+            <div class="agent-mobile-card__desc">Canaux de commande et d'entrée de données.</div>
+          </div>
+          
+          <div class="agent-mobile-connector"></div>
+
+          <!-- Node 02: Personal Agent Core (Main highlighted node) -->
+          <div class="agent-mobile-card agent-mobile-card--agent">
+            <div class="agent-mobile-card__header">
+              <span class="agent-mobile-card__badge">[02]</span>
+              <div class="agent-mobile-card__icons">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="10" rx="2"/><circle cx="8" cy="16" r="1.5"/><circle cx="16" cy="16" r="1.5"/><path d="M9 7l3 3 3-3M12 10v1"/></svg>
+              </div>
+            </div>
+            <div class="agent-mobile-card__title">AGENT PERSONNEL</div>
+            <div class="agent-mobile-card__desc">Comprend le contexte, prend les décisions et planifie l'exécution.</div>
+            <div class="agent-mobile-card__status">
+              <span class="agent-mobile-card__status-dot"></span>
+              <span class="agent-mobile-card__status-dot"></span>
+              <span class="agent-mobile-card__status-dot"></span>
+            </div>
+          </div>
+
+          <div class="agent-mobile-connector"></div>
+
+          <!-- Node 03: Memory -->
+          <div class="agent-mobile-card agent-mobile-card--coral">
+            <div class="agent-mobile-card__header">
+              <span class="agent-mobile-card__badge">[03]</span>
+              <div class="agent-mobile-card__icons">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"/></svg>
+              </div>
+            </div>
+            <div class="agent-mobile-card__title">MÉMOIRE</div>
+            <div class="agent-mobile-card__desc">Préférences, historique et contexte utilisateur long terme.</div>
+          </div>
+
+          <div class="agent-mobile-connector"></div>
+
+          <!-- Node 04: Tools / Connectors -->
+          <div class="agent-mobile-card agent-mobile-card--yellow">
+            <div class="agent-mobile-card__header">
+              <span class="agent-mobile-card__badge">[04]</span>
+              <div class="agent-mobile-card__icons">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+              </div>
+            </div>
+            <div class="agent-mobile-card__title">OUTILS / CONNECTEURS</div>
+            <div class="agent-mobile-card__desc">Appels d'APIs tierces, intégration de services, et actions concrètes.</div>
+          </div>
+
+          <div class="agent-mobile-connector"></div>
+
+          <!-- Node 05: MCP -->
+          <div class="agent-mobile-card agent-mobile-card--cyan">
+            <div class="agent-mobile-card__header">
+              <span class="agent-mobile-card__badge">[05]</span>
+              <div class="agent-mobile-card__icons">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+              </div>
+            </div>
+            <div class="agent-mobile-card__title">MCP</div>
+            <div class="agent-mobile-card__desc">Model Context Protocol pour connecter dynamiquement les sources de données.</div>
+          </div>
+
+          <div class="agent-mobile-connector"></div>
+
+          <!-- Node 06: Mission Mode -->
+          <div class="agent-mobile-card agent-mobile-card--coral">
+            <div class="agent-mobile-card__header">
+              <span class="agent-mobile-card__badge">[06]</span>
+              <div class="agent-mobile-card__icons">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/></svg>
+              </div>
+            </div>
+            <div class="agent-mobile-card__title">MODE MISSION</div>
+            <div class="agent-mobile-card__desc">Planification autonome et résolution asynchrone d'objectifs complexes.</div>
+          </div>
+
+          <div class="agent-mobile-connector"></div>
+
+          <!-- Node 07: Personal Hub -->
+          <div class="agent-mobile-card agent-mobile-card--yellow">
+            <div class="agent-mobile-card__header">
+              <span class="agent-mobile-card__badge">[07]</span>
+              <div class="agent-mobile-card__icons">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="9"/><rect x="14" y="3" width="7" height="5"/></svg>
+              </div>
+            </div>
+            <div class="agent-mobile-card__title">PERSONAL HUB</div>
+            <div class="agent-mobile-card__desc">Interface de contrôle pour les mini-applications (Budget, Planner, Notes).</div>
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ==========================================================================
+         MISSIONS IA SECTION
+         ========================================================================== -->
+    <section class="missions" id="missions">
+      
+      <div class="section-header" id="projects">
+        <span class="section-header__badge">[03]</span>
+        <h2 class="section-header__title">MISSIONS IA</h2>
+        <p class="section-header__desc">
+          Des systèmes IA appliqués à des problèmes métier concrets.
+        </p>
+      </div>
+
+      <!-- Missions Grid (desktop horizontal, mobile vertical) -->
+      <div class="missions__grid" id="missions-grid" role="tablist" aria-label="AI Missions Selection">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+
+      <!-- Selected Mission Detail Panel (Desktop only) -->
+      <div class="missions__detail brutalist-border" id="missions-detail">
+        <!-- Rendered dynamically by script.js -->
+      </div>
+      
+    </section>
+
+    <!-- ==========================================================================
+         PASS ATS SECTION
+         ========================================================================== -->
+    <section class="pass-ats" id="pass-ats">
+      <div class="pass-ats__layout">
+        
+        <!-- Left Column: Copy & Proofs -->
+        <div class="pass-ats__info">
+          
+          <div class="section-header">
+            <span class="section-header__badge">[04]</span>
+            <h2 class="section-header__title">PASS ATS</h2>
+            <p class="section-header__desc">Plateforme IA de recherche d'emploi & CV</p>
+          </div>
+          
+          <p class="pass-ats__desc">
+            Plateforme IA complète pour la recherche d'offres d'emploi, l'analyse de profil candidat et la génération automatique de CV optimisé et adapté aux critères ATS.
+          </p>
+
+        </div>
+
+        <!-- Right Column: Pipeline board (Desktop diagram, hidden on mobile) -->
+        <div class="pass-ats__visual">
+          <div class="pass-ats__pipeline-board brutalist-border">
+            
+            <!-- Corner brackets -->
+            <div class="lab-board__corner lab-board__corner--tl"></div>
+            <div class="lab-board__corner lab-board__corner--tr"></div>
+            <div class="lab-board__corner lab-board__corner--bl"></div>
+            <div class="lab-board__corner lab-board__corner--br"></div>
+
+            <a href="https://pass-ats.com" target="_blank" rel="noopener noreferrer" class="pass-ats__live-link brutalist-border">
+              Produit déployé &rarr;
+            </a>
+
+            <h4 class="pipeline-title">Flux produit</h4>
+            
+            <div class="pass-ats__flow">
+              
+              <!-- Step 1 -->
+              <div class="pass-ats__step">
+                <span class="pass-ats__step-badge">[01]</span>
+                <div class="pass-ats__step-icon-wrapper pass-ats__step-icon-wrapper--yellow brutalist-border">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                  </svg>
+                </div>
+                <span class="pass-ats__step-label">Profil candidat</span>
+              </div>
+
+              <div class="pass-ats__flow-arrow">&rarr;</div>
+
+              <!-- Step 2 -->
+              <div class="pass-ats__step">
+                <span class="pass-ats__step-badge">[02]</span>
+                <div class="pass-ats__step-icon-wrapper pass-ats__step-icon-wrapper--cyan brutalist-border">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                    <circle cx="12" cy="14" r="2"/>
+                  </svg>
+                </div>
+                <span class="pass-ats__step-label">Offre d'emploi / API</span>
+              </div>
+
+              <div class="pass-ats__flow-arrow">&rarr;</div>
+
+              <!-- Step 3 : AI MATCHING AGENT (HIGHLIGHTED CORE STAGE) -->
+              <div class="pass-ats__step pass-ats__step--core">
+                <span class="pass-ats__step-badge">[03] MOTEUR IA</span>
+                <div class="pass-ats__step-icon-wrapper pass-ats__step-icon-wrapper--core brutalist-border">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="10" rx="2"/>
+                    <circle cx="8" cy="16" r="1.5"/>
+                    <circle cx="16" cy="16" r="1.5"/>
+                    <path d="M9 7l3 3 3-3M12 10v1"/>
+                  </svg>
+                </div>
+                <span class="pass-ats__step-label">Agent de matching IA</span>
+              </div>
+
+              <div class="pass-ats__flow-arrow">&rarr;</div>
+
+              <!-- Step 4 -->
+              <div class="pass-ats__step">
+                <span class="pass-ats__step-badge">[04]</span>
+                <div class="pass-ats__step-icon-wrapper pass-ats__step-icon-wrapper--yellow brutalist-border">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                    <path d="M16 13h-8M12 17h-4"/>
+                  </svg>
+                </div>
+                <span class="pass-ats__step-label">Adaptation du CV</span>
+              </div>
+
+              <div class="pass-ats__flow-arrow">&rarr;</div>
+
+              <!-- Step 5 -->
+              <div class="pass-ats__step">
+                <span class="pass-ats__step-badge">[05]</span>
+                <div class="pass-ats__step-icon-wrapper pass-ats__step-icon-wrapper--cyan brutalist-border">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <path d="M8 12h3M8 16h5"/>
+                  </svg>
+                </div>
+                <span class="pass-ats__step-label">Export Word / PDF</span>
+              </div>
+
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Layout: Dossier Card + Vertical Connected Stepper (hidden on desktop) -->
+        <div class="pass-ats__mobile-flow">
+          
+          <div class="pass-mobile-dossier brutalist-border">
+            <a href="https://pass-ats.com" target="_blank" rel="noopener noreferrer" class="pass-mobile-live-link brutalist-border">
+              Produit déployé &rarr;
+            </a>
+
+            <div class="pass-mobile-dossier__header">
+              <span class="pass-mobile-dossier__badge">[03]</span>
+              <div class="pass-mobile-dossier__icon">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                  <polyline points="14 2 14 8 20 8"/>
+                  <path d="M6 18c0-2 4-3 4-3s4 1 4 3"/>
+                </svg>
+              </div>
+            </div>
+            
+            <h3 class="pass-mobile-dossier__title">PASS ATS</h3>
+            <p class="pass-mobile-dossier__desc">
+              Plateforme IA pour adapter son CV à une offre.
+            </p>
+
+            <div class="pass-mobile-dossier__divider"></div>
+
+            <h4 class="pipeline-title">Parcours</h4>
+
+            <!-- Vertical Connected Stepper -->
+            <div class="pass-mobile-stepper">
+              
+              <!-- Step 1 -->
+              <div class="pass-stepper-node pass-stepper-node--yellow">
+                <div class="pass-stepper-node__icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                    <circle cx="12" cy="7" r="4"/>
+                  </svg>
+                </div>
+                <div class="pass-stepper-node__text">
+                  <span class="pass-stepper-node__label">1. CV / profil</span>
+                </div>
+              </div>
+
+              <div class="pass-stepper-arrow">&darr;</div>
+
+              <!-- Step 2 -->
+              <div class="pass-stepper-node pass-stepper-node--cyan">
+                <div class="pass-stepper-node__icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="2" y="7" width="20" height="14" rx="2" ry="2"/>
+                    <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/>
+                    <circle cx="12" cy="14" r="2"/>
+                  </svg>
+                </div>
+                <div class="pass-stepper-node__text">
+                  <span class="pass-stepper-node__label">2. Offre d'emploi</span>
+                </div>
+              </div>
+
+              <div class="pass-stepper-arrow">&darr;</div>
+
+              <!-- Step 3 : Core Matching Agent highlighted -->
+              <div class="pass-stepper-node pass-stepper-node--core">
+                <div class="pass-stepper-node__icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="11" width="18" height="10" rx="2"/>
+                    <circle cx="8" cy="16" r="1.5"/>
+                    <circle cx="16" cy="16" r="1.5"/>
+                    <path d="M9 7l3 3 3-3M12 10v1"/>
+                  </svg>
+                </div>
+                <div class="pass-stepper-node__text">
+                  <span class="pass-stepper-node__label">3. Agent de matching IA</span>
+                </div>
+              </div>
+
+              <div class="pass-stepper-arrow">&darr;</div>
+
+              <!-- Step 4 -->
+              <div class="pass-stepper-node pass-stepper-node--yellow">
+                <div class="pass-stepper-node__icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <polyline points="14 2 14 8 20 8"/>
+                  </svg>
+                </div>
+                <div class="pass-stepper-node__text">
+                  <span class="pass-stepper-node__label">4. Adaptation du CV</span>
+                </div>
+              </div>
+
+              <div class="pass-stepper-arrow">&darr;</div>
+
+              <!-- Step 5 -->
+              <div class="pass-stepper-node pass-stepper-node--cyan">
+                <div class="pass-stepper-node__icon">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+                    <path d="M8 12h3M8 16h5"/>
+                  </svg>
+                </div>
+                <div class="pass-stepper-node__text">
+                  <span class="pass-stepper-node__label">5. CV Word / PDF</span>
+                </div>
+              </div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ==========================================================================
+         COMMUNITY & CONTACT SECTION (Desktop layout)
+         ========================================================================== -->
+    <section class="community-contact desktop-only" id="community">
+      
+      <!-- Part 1: Community Proof -->
+      <div class="community-proof">
+        
+        <!-- Left column -->
+        <div class="community-proof__info">
+          <div class="section-header">
+            <h2 class="section-header__title">LA COMMUNAUTÉ<br>EN MOUVEMENT <span class="title-dot"></span></h2>
+            <p class="section-header__desc">Une communauté active autour de l'IA utile, du build et du partage.</p>
+          </div>
+          <div class="community-proof__dots">
+            <span class="community-proof__dot"></span>
+            <span class="community-proof__dot"></span>
+            <span class="community-proof__dot"></span>
+          </div>
+        </div>
+
+        <!-- Right column: 4 aligned cards -->
+        <div class="community-proof__grid">
+          
+          <!-- Card 1 -->
+          <div class="community-card community-card--yellow brutalist-border">
+            <span class="community-card__badge">[01]</span>
+            <div class="community-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+            </div>
+            <h3 class="community-card__title">BORIS.AI<br>TIKTOK</h3>
+            <div class="community-card__metric">8K+<br><span class="community-card__metric-label">ABONNÉS</span></div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="community-card community-card--cyan brutalist-border">
+            <span class="community-card__badge">[02]</span>
+            <div class="community-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/><path d="M16.5 13.5c-.2-.1-.6-.3-.7-.4-.1-.1-.2-.2-.2-.3 0-.1.1-.3.2-.4.1-.1.2-.2.3-.3.1-.1.1-.2.1-.3s-.1-.3-.2-.5c-.1-.2-.2-.5-.3-.6-.1-.1-.3-.2-.4-.2-.2 0-.3.1-.4.2L13 12c-.5.5-.7 1.2-.5 1.9.2.6.5 1.1.9 1.5.4.4.9.7 1.5.9.7.2 1.4 0 1.9-.5l.8-.8c.1-.1.2-.2.2-.4 0-.1-.1-.3-.2-.4z"/></svg>
+            </div>
+            <h3 class="community-card__title">CHAÎNE<br>WHATSAPP</h3>
+            <div class="community-card__metric">~1000<br><span class="community-card__metric-label">MEMBRES</span></div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="community-card community-card--coral brutalist-border">
+            <span class="community-card__badge">[03]</span>
+            <div class="community-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="community-card__title">COMMUNAUTÉ<br>WHATSAPP</h3>
+            <div class="community-card__metric">~400<br><span class="community-card__metric-label">MEMBRES</span></div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="community-card community-card--yellow brutalist-border">
+            <span class="community-card__badge">[04]</span>
+            <div class="community-card__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            </div>
+            <h3 class="community-card__title">WEBINAIRES<br>& FORMATIONS IA</h3>
+            <div class="community-card__graphic">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><rect x="7" y="10" width="3" height="11" fill="currentColor"/><rect x="12" y="6" width="3" height="15" fill="currentColor"/><rect x="17" y="14" width="3" height="7" fill="currentColor"/></svg>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Part 2: Contact CTA -->
+      <div class="contact-cta brutalist-border" id="contact">
+        
+        <!-- Corner brackets -->
+        <div class="lab-board__corner lab-board__corner--tl"></div>
+        <div class="lab-board__corner lab-board__corner--tr"></div>
+        <div class="lab-board__corner lab-board__corner--bl"></div>
+        <div class="lab-board__corner lab-board__corner--br"></div>
+
+        <div class="contact-cta__layout">
+          
+          <div class="contact-cta__left">
+            <h2 class="contact-cta__title">RESTONS<br>EN CONTACT <span class="title-dot"></span></h2>
+          </div>
+
+          <div class="contact-cta__right">
+            <span class="contact-cta__badge">[05]</span>
+            <p class="contact-cta__text">
+              Vous cherchez quelqu'un capable de comprendre le métier, construire le système IA et l'expliquer aux équipes ?
+            </p>
+            
+            <div class="contact-cta__buttons">
+              
+              <a href="https://linkedin.com/in/boriskoulevo" target="_blank" rel="noopener noreferrer" class="contact-cta__btn contact-cta__btn--yellow brutalist-border brutalist-shadow btn-hover-effect">
+                <span class="contact-cta__btn-icon contact-cta__btn-icon--linkedin">in</span>
+                LINKEDIN &rarr;
+              </a>
+
+              <a href="mailto:boris@example.com" class="contact-cta__btn brutalist-border brutalist-shadow btn-hover-effect">
+                <span class="contact-cta__btn-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><polyline points="21 7 12 14 3 7"/></svg>
+                </span>
+                EMAIL &rarr;
+              </a>
+
+              <a href="#missions" class="contact-cta__btn brutalist-border brutalist-shadow btn-hover-effect">
+                <span class="contact-cta__btn-icon">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+                </span>
+                VOIR PROJETS &rarr;
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+
+      <!-- Footer desktop -->
+      <footer class="footer-desktop">
+        <div class="footer-desktop__left">
+          &copy; 2026 Boris Koulevo • Tous droits réservés.
+        </div>
+        <div class="footer-desktop__right">
+          FAIT AVEC INTENTION <span style="color: var(--accent-coral);">&hearts;</span> ET CODE <span class="footer-desktop__squares"><span class="sq--yellow"></span><span class="sq--coral"></span><span class="sq--cyan"></span></span>
+        </div>
+      </footer>
+
+    </section>
+
+    <!-- ==========================================================================
+         COMMUNITY & CONTACT SECTION (Mobile layout - Reference 10)
+         ========================================================================== -->
+    <section class="community-contact-mobile mobile-only" id="contact-mobile">
+      
+      <h2 class="mobile-contact__title">PARLONS<br>IA</h2>
+      <div class="mobile-contact__divider"></div>
+      
+      <h3 class="mobile-contact__subtitle">Une communauté en mouvement.</h3>
+      <p class="mobile-contact__desc">
+        Vulgarisation IA, retours d'expérience, ressources pratiques, webinaires et échanges autour des usages concrets de l'IA.
+      </p>
+
+      <!-- Stat grid 2x2 -->
+      <div class="mobile-stat-grid">
+        
+        <!-- Trophy card -->
+        <div class="mobile-stat-card mobile-stat-card--yellow brutalist-border">
+          <div class="mobile-stat-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6M18 9h1.5a2.5 2.5 0 0 0 0-5H18M4 22h16M10 14.66V17c0 .55-.45 1-1 1H4v2h16v-2h-5c-.55 0-1-.45-1-1v-2.34M12 2a7 7 0 0 0-7 7h14a7 7 0 0 0-7-7z"/>
+            </svg>
+          </div>
+          <div class="mobile-stat-card__number">8K+</div>
+          <div class="mobile-stat-card__label">ABONNÉS TIKTOK</div>
+        </div>
+
+        <!-- Followers card -->
+        <div class="mobile-stat-card mobile-stat-card--coral brutalist-border">
+          <div class="mobile-stat-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/>
+            </svg>
+          </div>
+          <div class="mobile-stat-card__number">~1000</div>
+          <div class="mobile-stat-card__label">CHAÎNE WHATSAPP</div>
+        </div>
+
+        <!-- WhatsApp card -->
+        <div class="mobile-stat-card mobile-stat-card--cyan brutalist-border">
+          <div class="mobile-stat-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+              <path d="M16.5 13.5c-.2-.1-.6-.3-.7-.4-.1-.1-.2-.2-.2-.3 0-.1.1-.3.2-.4.1-.1.2-.2.3-.3.1-.1.1-.2.1-.3s-.1-.3-.2-.5c-.1-.2-.2-.5-.3-.6-.1-.1-.3-.2-.4-.2-.2 0-.3.1-.4.2L13 12c-.5.5-.7 1.2-.5 1.9.2.6.5 1.1.9 1.5.4.4.9.7 1.5.9.7.2 1.4 0 1.9-.5l.8-.8c.1-.1.2-.2.2-.4 0-.1-.1-.3-.2-.4z"/>
+            </svg>
+          </div>
+          <div class="mobile-stat-card__number">~400</div>
+          <div class="mobile-stat-card__label">COMMUNAUTÉ WHATSAPP</div>
+        </div>
+
+        <!-- Community card -->
+        <div class="mobile-stat-card mobile-stat-card--yellow brutalist-border">
+          <div class="mobile-stat-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+          </div>
+          <div class="mobile-stat-card__number">IA</div>
+          <div class="mobile-stat-card__label">WEBINAIRES & FORMATIONS</div>
+        </div>
+
+      </div>
+
+      <h3 class="mobile-contact__subtitle mobile-contact__subtitle--contact">Restons en contact.</h3>
+      <p class="mobile-contact__desc">
+        Je peux cadrer le besoin, concevoir l'architecture, construire le produit et l'expliquer aux équipes.
+      </p>
+
+      <!-- Mobile CTA buttons vertical stack -->
+      <div class="mobile-cta-stack">
+        
+        <a href="https://linkedin.com/in/boriskoulevo" target="_blank" rel="noopener noreferrer" class="mobile-cta-btn mobile-cta-btn--yellow">
+          <div class="mobile-cta-btn__left">
+            <div class="mobile-cta-btn__icon mobile-cta-btn__icon--linkedin">in</div>
+            <span class="mobile-cta-btn__label">LINKEDIN</span>
+          </div>
+          <span class="mobile-cta-btn__arrow">&rarr;</span>
+        </a>
+
+        <a href="mailto:boris@example.com" class="mobile-cta-btn">
+          <div class="mobile-cta-btn__left">
+            <div class="mobile-cta-btn__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="16" rx="2"/><polyline points="21 7 12 14 3 7"/></svg>
+            </div>
+            <span class="mobile-cta-btn__label">EMAIL</span>
+          </div>
+          <span class="mobile-cta-btn__arrow">&rarr;</span>
+        </a>
+
+        <a href="#missions" class="mobile-cta-btn">
+          <div class="mobile-cta-btn__left">
+            <div class="mobile-cta-btn__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"/></svg>
+            </div>
+            <span class="mobile-cta-btn__label">VOIR PROJETS</span>
+          </div>
+          <span class="mobile-cta-btn__arrow">&rarr;</span>
+        </a>
+
+      </div>
+
+      <!-- Footer mobile -->
+      <footer class="footer-mobile">
+        <div class="footer-mobile__heart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <p class="footer-mobile__text">MERCI D'AVOIR PARCOURU LE LAB</p>
+        <p class="footer-mobile__subtext">A BIENTOT !</p>
+        <p class="footer-mobile__copyright">&copy; 2026 Boris Koulevo</p>
+      </footer>
+
+    </section>
+  </main>
+
+  <!-- Mobile Detail Dialog (Bottom Sheet / Overlay) -->
+  <div class="mobile-dialog-overlay" id="mobile-mission-overlay" role="dialog" aria-modal="true" aria-hidden="true">
+    <div class="mobile-dialog brutalist-border brutalist-shadow">
+      <!-- Contenu injecté dynamiquement par JS -->
+    </div>
+  </div>
+
+  <!-- JS Logic -->
+  <script src="script.js"></script>
+</body>
+</html>
